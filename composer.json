@@ -1,0 +1,7 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.11",
+        "spipu/html2pdf": "^5.3",
+        "davidscotttufts/php-barcode": "^2.1"
+    }
+}
