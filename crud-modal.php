@@ -258,7 +258,7 @@ if ($result) {
                     <li class="nav-item">
                         <a href="mahasiswa.php" class="nav-link">
                             <i class="nav-icon fas fa-users"></i>
-                            <p>Data Mahasiswa</p>
+                            <p>Data Siswa</p>
                         </a>
                     </li>
 
@@ -390,7 +390,7 @@ if ($result) {
                                                 } elseif ($akun['level'] == 2) {
                                                     echo 'Operator Barang';
                                                 } else {
-                                                    echo 'Operator Mahasiswa';
+                                                    echo 'Operator Siswa';
                                                 }
                                                 ?>
                                             </td>
@@ -506,7 +506,7 @@ if ($result) {
                             <option value="">-- Pilih Level --</option>
                             <option value="1">Admin</option>
                             <option value="2">Operator Barang</option>
-                            <option value="3">Operator Mahasiswa</option>
+                            <option value="3">Operator Siswa</option>
                         </select>
                     </div>
 
@@ -606,7 +606,7 @@ if ($result) {
                                 </option>
 
                                 <option value="3" <?= $akun['level'] == 3 ? 'selected' : ''; ?>>
-                                    Operator Mahasiswa
+                                    Operator Siswa
                                 </option>
 
                             </select>

@@ -103,7 +103,7 @@ if (isset($_POST['tambah'])) {
           <li class="nav-item">
             <a href="mahasiswa.php" class="nav-link active">
               <i class="nav-icon fas fa-users"></i>
-              <p>Data Mahasiswa</p>
+              <p>Data Siswa</p>
             </a>
           </li>
           <li class="nav-item">
@@ -130,7 +130,7 @@ if (isset($_POST['tambah'])) {
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1 class="m-0"><i class="fas fa-user-plus"></i> Tambah Mahasiswa</h1>
+            <h1 class="m-0"><i class="fas fa-user-plus"></i> Tambah Siswa</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">

@@ -35,7 +35,7 @@ $query_tampil = mysqli_query(
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>AdminLTE 3 | Data Mahasiswa</title>
+    <title>AdminLTE 3 | Data Siswa</title>
 
     <!-- Google Font -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
@@ -204,7 +204,7 @@ $query_tampil = mysqli_query(
                     <li class="nav-item">
                         <a href="mahasiswa.php" class="nav-link active">
                             <i class="nav-icon fas fa-users"></i>
-                            <p>Data Mahasiswa</p>
+                            <p>Data Siswa</p>
                         </a>
                     </li>
                     <li class="nav-item">
@@ -233,7 +233,7 @@ $query_tampil = mysqli_query(
                 <div class="row mb-2">
                     <div class="col-sm-6">
                         <h1 class="m-0">
-                            <i class="fas fa-users"></i> Data Mahasiswa
+                            <i class="fas fa-users"></i> Data Siswa
                         </h1>
                     </div>
                     <div class="col-sm-6">
@@ -242,7 +242,7 @@ $query_tampil = mysqli_query(
                                 <a href="#">Home</a>
                             </li>
                             <li class="breadcrumb-item active">
-                                Data Mahasiswa
+                                Data Siswa
                             </li>
                         </ol>
                     </div>
@@ -256,7 +256,7 @@ $query_tampil = mysqli_query(
                 <div class="card">
                     <!-- Card Header -->
                     <div class="card-header">
-                        <h3 class="card-title">Tabel Data Mahasiswa</h3>
+                        <h3 class="card-title">Tabel Data Siswa</h3>
                     </div>
 
                     <!-- Card Body -->
@@ -267,7 +267,7 @@ $query_tampil = mysqli_query(
                             <a href="tambah-mahasiswa.php" class="btn btn-primary btn-sm">
                                 <i class="fas fa-plus"></i> Tambah
                             </a>
-                            <a href="download-excel-siswa.php" class="btn btn-success btn-sm">
+                            <a href="download-excel-mahasiswa.php" class="btn btn-success btn-sm">
                                 <i class="fas fa-file-excel"></i> Download Excel
                             </a>
                             <a href="download-pdf-siswa.php" class="btn btn-danger btn-sm">

@@ -164,7 +164,7 @@ if (!$query_tampil) {
           <li class="nav-item">
             <a href="mahasiswa.php" class="nav-link">
               <i class="nav-icon fas fa-users"></i>
-              <p>Data Mahasiswa</p>
+              <p>Data Siswa</p>
             </a>
           </li>
 
